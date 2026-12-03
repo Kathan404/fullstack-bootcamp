@@ -60,6 +60,49 @@ git pull origin main
 
 Merging conflicts.
 
+# DAY 4(1/12/26)
+# How the web works
+Overview of web standard
+Studied about client and servers,
+For data back and forth, needed things-
+>Internet connection
+>TCP/IP Protocol
+>DNS
+>HTTP
+>Files
+
+Packets(consists of header and paqyload)
+Http basics
+Components of URL
+
+# DAY 5(2/12/2026)
+# Coding with AI
+Understood the funtionality of claude code
+WHY its different from other tools
+Its workflow
+CLAUDE.md file, subagents, skills, MCP, Hooks
+Setup and codebase understanding
+Testing, Error debugging
+Exploring github integration
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
