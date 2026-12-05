@@ -85,6 +85,59 @@ Setup and codebase understanding
 Testing, Error debugging
 Exploring github integration
 
+# DAY 6(3/12/2026)
+# Next.js Learn
+Chapter 1	Getting Started
+Chapter 2	CSS Styling
+Chapter 3	Optimizing Fonts and Images
+Chapter 4	Creating Layouts and Pages
+Chapter 5	Navigating Between Pages
+Chapter 6	Setting Up Your Database
+Chapter 7	Fetching Data
+Chapter 8	Static and Dynamic Rendering
+Chapter 9	Streaming
+Chapter 10	Adding Search and Pagination
+Chapter 11	Mutating Data
+Chapter 12	Handling Errors
+Chapter 13	Improving Accessibility
+Chapter 14	Adding Authentication
+Chapter 15	Adding Metadata
+
+# DAY 7(4/12/26)
+# Data and Auth
+Learned about supabase platform
+Create supabase project, how to setup databse
+And many other steps 
+
+# DAY 8(5/12/26)
+# Debugging and Quality control 
+
+Studied about Debbuging and its various techniques,
+Printf Debugging and Logging
+Record-Replay Debugging
+System Call Tracing
+bpftrace and eBPF
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
